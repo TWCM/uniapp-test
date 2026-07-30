@@ -1,0 +1,47 @@
+{
+  "header": {
+    "language": "繁",
+    "languageLabel": "繁體中文",
+    "languageEn": "English",
+    "languageTitle": "選擇語言",
+    "contactUs": "聯絡我們"
+  },
+  "login": {
+    "title": "客戶登入",
+    "loginTypePassport": "身份證 / 護照號碼",
+    "loginTypeUsername": "用戶名稱",
+    "usernameLabel": "用戶名稱",
+    "usernameRequired": "請輸入您的用戶名稱",
+    "passportLabel": "身份證 / 護照號碼",
+    "passportRequired": "請輸入身份證 / 護照號碼。",
+    "passportTip1": "所有數字及英文字母，符號除外",
+    "passportTip2": "例如：香港身分證號碼 A123456(7) 輸入為 A1234567",
+    "passwordLabel": "密碼",
+    "passwordRequired": "請輸入您的密碼",
+    "forgotUsername": "忘記用戶名稱",
+    "forgotPassword": "忘記密碼",
+    "loginButton": "登入",
+    "loginSuccess": "登入成功！",
+    "loginSuccessDesc": "歡迎回來",
+    "loginFailed": "登入失敗",
+    "loginFailedDesc": "用戶名稱或密碼不正確",
+    "newAccount": "還未成為會員?",
+    "register": "登記 / 啟動",
+    "termsPrefix": "閣下登入即代表同意接納本網站之",
+    "termsDisclaimer": "免責聲明和知識產權條文",
+    "termsAnd": "和",
+    "termsPrivacy": "私隱政策",
+    "passportTooltip": "<ul><li><b>香港身份證號碼：</b>A123456(7) 輸入為A1234567。</li><li><b>中國公民身份號碼：</b>輸入所有數字及英文字母。例如11010119000101123X 輸入為11010119000101123X。</li><li><b>護照號碼或其他身份證件號碼：</b>輸入所有數字及英文字母，符號除外。例如AB-123(C) 輸入為AB123C。</li> <li>公司客戶請使用用戶名稱登入。</li></ul>"
+  },
+  "download": {
+    "title": "下載 PRUmobile App"
+  },
+  "footer": {
+    "regulatory": "監管披露",
+    "security": "保安提示",
+    "disclaimer": "註: 與本站連結之其他網站可能載有未經香港證券及期貨事務監察委員會批核之產品資料，此等產品亦不可在港發售。",
+    "copyright": "© 2026 保誠保險有限公司(保誠集團成員)。版權所有。",
+    "wechatTitle": "關注保誠官方微信帳號",
+    "wechatDesc": "使用微信掃瞄QR Code<br />或搜尋微信帳戶: PrudentialHKLtd"
+  }
+}

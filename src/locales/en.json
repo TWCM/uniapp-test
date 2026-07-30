@@ -1,0 +1,48 @@
+{
+  "header": {
+    "language": "EN",
+    "languageLabel": "English",
+    "languageEn": "English",
+    "languageTc": "繁體中文",
+    "languageTitle": "Select Language",
+    "contactUs": "Contact Us"
+  },
+  "login": {
+    "title": "Customer Login",
+    "loginTypePassport": "HKID / Passport No.",
+    "loginTypeUsername": "Username",
+    "usernameLabel": "Username",
+    "usernameRequired": "Please enter your Username",
+    "passportLabel": "HKID / Passport No.",
+    "passportRequired": "Please enter your HKID / Passport No.",
+    "passportTip1": "Numbers and letters only, exclude symbols",
+    "passportTip2": "e.g. HKID A123456(7) input as A1234567",
+    "passwordLabel": "Password",
+    "passwordRequired": "Please enter your Password",
+    "forgotUsername": "Forgot Username",
+    "forgotPassword": "Forgot Password",
+    "loginButton": "Login",
+    "loginSuccess": "Login Successful!",
+    "loginSuccessDesc": "Welcome back",
+    "loginFailed": "Login Failed",
+    "loginFailedDesc": "Incorrect username or password",
+    "newAccount": "Not a member yet?",
+    "register": "Register / Activate",
+    "termsPrefix": "By logging in, you agree to the",
+    "termsDisclaimer": "Disclaimer and Intellectual Property Rights",
+    "termsAnd": "and",
+    "termsPrivacy": "Privacy Policy",
+    "passportTooltip": "<ul><li><b>HKID Number:</b> A123456(7) input as A1234567.</li><li><b>Mainland China ID Number:</b> Input all numbers and letters. e.g. 11010119000101123X input as 11010119000101123X.</li><li><b>Passport or other ID Number:</b> Input all numbers and letters, exclude symbols. e.g. AB-123(C) input as AB123C.</li> <li>Corporate customers please use Username to login.</li></ul>"
+  },
+  "download": {
+    "title": "Download PRUmobile App"
+  },
+  "footer": {
+    "regulatory": "Regulatory Information",
+    "security": "Security Alerts",
+    "disclaimer": "Note: Other websites linked to this site may contain product information not authorised by the Securities and Futures Commission of Hong Kong, and such products are not available for sale in Hong Kong.",
+    "copyright": "© 2026 Prudential Hong Kong Limited (A member of Prudential plc). All rights reserved.",
+    "wechatTitle": "Follow Prudential Official WeChat Account",
+    "wechatDesc": "Scan QR Code with WeChat<br />or search WeChat account: PrudentialHKLtd"
+  }
+}
